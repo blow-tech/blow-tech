@@ -2,7 +2,7 @@
 
 **Infrastructure Engineer | Windows • Linux • Microsoft 365 • VMware • Automation**
 
-7+ years running hybrid Windows, Linux and Microsoft 365 environments. I build
+10+ years running hybrid Windows, Linux and Microsoft 365 environments. I build
 automation that is repeatable, auditable and safe to run: read-only by default,
 validated in CI, and designed around restore and rollback first.
 
