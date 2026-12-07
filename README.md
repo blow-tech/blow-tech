@@ -6,7 +6,7 @@
 
 ## About me
 
-Infrastructure and Systems Engineer with 10+ years of experience operating, maintaining and supporting enterprise Windows, Linux and Microsoft 365 environments.
+Infrastructure and Systems Engineer with 5+ years of experience operating, maintaining and supporting enterprise Windows, Linux and Microsoft 365 environments.
 
 My technical focus includes hybrid infrastructure, identity and access management, virtualization, infrastructure automation, security, monitoring and operational reliability.
 
