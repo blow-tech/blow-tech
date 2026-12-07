@@ -137,7 +137,7 @@ A collection of operational automation and reporting tools for Windows infrastru
 
 Current areas of technical development:
 
-- Linux Foundation Certified System Administrator (LFCS) — In progress.
+- Linux Foundation Certified System Administrator
 - Advanced Linux systems administration and troubleshooting.
 - Infrastructure as Code and configuration management.
 - Hybrid cloud and identity architecture.
@@ -161,7 +161,7 @@ Public repositories are intended for educational, laboratory and professional re
 ## Connect with me
 
 - [GitHub Portfolio](https://github.com/blow-tech)
-- LinkedIn: Add your professional LinkedIn profile URL here.
+
 
 ---
 
